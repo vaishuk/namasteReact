@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Hello World</title>
+    </head>
+    
+    <body>
+        <h1 id="root"></h1>
+        <div id ="parent"></div>
+    </body>
+    <script>
+        document.getElementById('root').innerHTML = 'Hello';
+        let parent = document.getElementById('parent');
+        let heading = document.createElement('h1');
+        heading.innerHTML = 'Hello Heading';
+        parent.appendChild(heading);
+    </script>
+</html>
